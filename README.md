@@ -972,6 +972,18 @@
 ## 🔧 Infrastructure & DevOps
 
 > Cloud infrastructure, containers, networking, proxy tools, and observability platforms.
+>
+> **📌 Remote access to a home server — the 8-way bracket, with real numbers.** From `techreefdaily` reel (153 likes), which ran Tailscale vs ZeroTier, WireGuard vs OpenVPN, NetBird vs Pangolin, Tailscale vs Cloudflare Tunnel, then a Tailscale-vs-NetBird final. **Winner: Tailscale.** All verified live 2026-12-13:
+>
+> - **Tailscale** ⭐**40.8k**, BSD-3-Clause — WireGuard mesh with **MagicDNS, NAT traversal** and near-zero config; won because devices key themselves and just appear. Managed coordination server, so your traffic touches their infra.
+> - **Headscale** ⭐**46.8k**, BSD-3-Clause — **the self-hosted Tailscale control server**: same clients, your coordination server. This is the actual answer to the "you rely on Tailscale's servers" objection in the comments, and it is **more starred than Tailscale**.
+> - **NetBird** ⭐31.8k, NOASSERTION — closest rival, fully self-hostable, critiques cloud consoles. Comment section splits hard ("Netbird is better"). Last commit 2026-12-13, actively developed.
+> - **Pangolin** (`fosrl/pangolin`) ⭐24.2k, NOASSERTION — **self-hosted identity-aware reverse proxy + VPN replacement on WireGuard**; zero-trust access to private resources. Different category: it exposes *services with SSO*, not a flat mesh.
+> - **ZeroTier** ⭐17.3k, NOASSERTION — battle-tested L2 mesh; won only the "one web console" round and lost. **Last commit 2026-09-03** — clearly slower than the rest.
+> - **cloudflared** (Cloudflare Tunnel) ⭐17.1k, Apache-2.0 — expose a service with no open ports. The reel's objection is the one that matters: **Cloudflare decrypts your traffic** at the edge.
+> - **OpenVPN** ⭐15.0k, NOASSERTION — lost to WireGuard on config size (long config files) and speed; still the most firewall-portable when only 443 passes.
+>
+> **Pick by shape, not by bracket:** mesh + zero effort → **Tailscale** · mesh + no third party → **Headscale** · mesh + fully self-hosted UI → **NetBird** · expose web services with SSO → **Pangolin** · no open ports and you accept TLS termination → **Cloudflare Tunnel**. The comments also push plain **WireGuard + Caddy/nginx** if you only need one service — fewer moving parts than any of these. For a **UGREEN NAS + Tailscale + Frigate** setup, keep Tailscale for the mesh; add Pangolin only if you want browser SSO in front of individual apps. ⚠️ The reel is sponsor-supported (Sharktech VPS, $3.98/mo, 2 vCPU/4GB/40GB NVMe/4TB) but the rankings hold up against the star counts.
 
 | Project | Description |
 |---|---|
