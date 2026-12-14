@@ -377,9 +377,9 @@
 | [💻 jcode](https://github.com/1jehuang/jcode) | High-performance Rust coding agent harness with self-editing |
 | [🤖 OpenHands](https://github.com/All-Hands-AI/OpenHands) | Autonomous AI software developer — writes code, fixes bugs, runs commands, browses web; replaces Devin AI (91.5k★) |
 | [🔍 code-review-graph](https://github.com/tirth8205/code-review-graph) | Graph-based AI code review assistant |
-| [� codegraph](https://github.com/colbymchenry/codegraph) | Code visualization and dependency graph analysis tool |
-| [�📜 spec-kit](https://github.com/github/spec-kit) | Toolkit from GitHub for authoring and validating specifications |
-| [🧩 n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | MCP server for designing and building n8n workflows with AI |
+| [🗺️ codegraph](https://github.com/colbymchenry/codegraph) | Code visualization and dependency graph analysis tool |
+| [📜 spec-kit](https://github.com/github/spec-kit) | Toolkit from GitHub for authoring and validating specifications |
+| [🧩 n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | ⭐**23.4k** — **The tool the "turns Claude into an n8n expert" reel is about** (the reel cuts off before naming it): an MCP server that lets Claude/ChatGPT/Cursor **operate n8n** — debug failing workflows (`n8n_executions` with `mode: "error"` returns the failing node and the items before it), edit in place without resending the whole workflow, **validate before going live**, `n8n_autofix_workflow` to repair common breaks, and build new workflows from **bundled knowledge of 4,104 nodes + 2,352 templates** (verified: 810 core + 3,294 community, 99% property coverage, 86% doc coverage) so the assistant configures *real* nodes instead of hallucinating them. Snapshots + rollback (up to 10 per workflow). MIT, TypeScript, actively pushed. ⚠️ **The honest caveat the reel skips: n8n now ships its own built-in instance MCP server** covering workflow build/edit, executions, versions, data tables and Agents. The built-in one is enough for a single recent n8n 2.x instance where you do credentials in the UI. **Add n8n-MCP when** you run multiple instances, want the assistant to create/update **credentials** (the built-in only edits descriptions), are on older n8n 1.x, or want autofix, error analysis, templates and a security audit. ⚠️ Requires a running n8n instance plus `N8N_API_KEY` (and `N8N_MCP_ACCESS_TOKEN` for agent/catalog tools) — the "free tool" is free *software*; n8n itself is fair-code and self-hosted. (reel 1506778974693399) |
 | [📡 Proxima](https://github.com/Zen4-bit/Proxima) | Multi-model MCP server and local AI gateway |
 | [🚦 9router](https://github.com/decolua/9router) | Local AI routing gateway for unified endpoint management |
 | [🔓 free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Collection of alternative tools for open-source Claude workflows |
@@ -412,7 +412,7 @@
 | [📲 LocalSend](https://github.com/localsend/localsend) | Privacy-focused local file sharing across any platform |
 | [📤 AlterSend](https://github.com/denislupookov/altersend) | ⭐2.1k — P2P file transfer directly between devices, E2E encrypted (Noise protocol), no accounts/cloud/size limits — **500GB+ transfers**, QR code or link share, **browser recipients need no app or account**, resume interrupted transfers, Windows/Mac/Linux/Android/iPhone (Apache-2.0; from reel DfKG3kHofbS) |
 | [🚀 Coolify](https://github.com/coollabsio/coolify) | All-in-one self-hosted Platform-as-a-Service (PaaS) solution — replaces Heroku, Netlify, Vercel; push-to-Git deploy, auto SSL, multi-server, DB backups (63.3k★) |
-| [� Telegraf](https://github.com/influxdata/telegraf) | Plugin-driven server agent for collecting and processing metrics and logs |
+| [📊 Telegraf](https://github.com/influxdata/telegraf) | Plugin-driven server agent for collecting and processing metrics and logs |
 | [🎮 Unity-MCP](https://github.com/CoplayDev/unity-mcp) | Bridge between AI assistants and Unity Editor — manage assets, control scenes, edit scripts, and automate tasks |
 | [📖 OpenWiki](https://github.com/langchain-ai/openwiki) | CLI that writes and maintains agent documentation for your codebase |
 | [👁️ Supervision](https://github.com/roboflow/supervision) | Reusable computer vision tools — detect, track, count, segment without boilerplate |
