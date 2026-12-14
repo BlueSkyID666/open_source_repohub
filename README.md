@@ -612,6 +612,7 @@
 |[mcncarl](https://github.com/mcncarl/mcncarl) | ⭐4 — AI product builder, open-source maintainer, and AI content creator. |
 | [superfile](https://github.com/yorukot/superfile) | ⭐24.2k — Pretty fancy and modern terminal file manager (MIT) |
 | [zword](https://github.com/sai2fast/zword) | ⭐2.4k — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (Apache-2.0) |
+||| [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | ⭐1.4k — Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on deskt |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -696,6 +697,7 @@
 |[AgentVerse-OS](https://github.com/agentverse-os/AgentVerse-OS) | ⭐1.2k — Personal cloud OS for a developer and their AI agents on a single server. One-command install on Ubuntu, then everything in the browser: a windowed desktop, isolated workspaces with VS Code, Claude Co (Apache-2.0) |
 |[openmed](https://github.com/maziyarpanahi/openmed) | ⭐5.9k — Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Ap (Apache-2.0) |
 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | ⭐6.1k — Game-Anything: Play Games. Learn Anything (MIT) |
+||| [meshmuse](https://github.com/liebridunin1973/meshmuse) | ⭐1.5k — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (MIT) |
 
 ## 📊 Token Usage & Cost Management
 
@@ -1014,6 +1016,7 @@
 | [best-cf-ips](https://github.com/LancelotRar/best-cf-ips) | ⭐635 — 为多个公开或开源Cloudflare优选IP项目进行聚合&去重&加国家区域标注&加旗帜 Unicode，每3小时更新 |
 | [🔄 Dagu](https://github.com/dagucloud/dagu) | ⭐4.3k — Self-hostable workflow orchestrator (DAG engine, web UI, no DB required) for teams whose main work isn't orchestration; GPL-3.0 (from reel/p Dd7ykrhDr9b) |
 | [🐸 Pullfrog](https://github.com/pullfrog/pullfrog) | ⭐1.3k — Model-agnostic BYOK GitHub bot that runs in GitHub Actions — PR review/fix automation, no vendor lock-in; MIT (from reel/p Dd7ykrhDr9b) |
+||| [HolyArrs](https://github.com/HolyArrs/HolyArrs) | ⭐3.6k — One self-hosted app for your shows, movies and music. (AGPL-3.0) |
 
 ## 🛡️ Security & Pentesting
 
@@ -1108,6 +1111,7 @@
 | [sculta](https://github.com/wrong-nebula/sculta) | ⭐18.9k — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server (GPL-3.0) |
 | [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ⭐6.1k — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. (MIT) |
 | [seo-skills](https://github.com/everyinfra/seo-skills) | ⭐1.4k — Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, (Apache-2.0) |
+||| [project-maya](https://github.com/mw00/project-maya) | ⭐4.0k — Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini ( (MIT) |
 
 
 <div align="center">
