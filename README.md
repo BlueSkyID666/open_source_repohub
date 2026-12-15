@@ -616,6 +616,7 @@
 | [superfile](https://github.com/yorukot/superfile) | ⭐24.2k — Pretty fancy and modern terminal file manager (MIT) |
 | [zword](https://github.com/sai2fast/zword) | ⭐2.4k — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (Apache-2.0) |
 | [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | ⭐1.4k — Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on deskt |
+||| [rscode](https://github.com/rokartur/rscode) | ⭐10.1k — Visual Studio Code, rebuilt in Rust (Apache-2.0) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -701,6 +702,7 @@
 |[openmed](https://github.com/maziyarpanahi/openmed) | ⭐5.9k — Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Ap (Apache-2.0) |
 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | ⭐6.1k — Game-Anything: Play Games. Learn Anything (MIT) |
 | [meshmuse](https://github.com/liebridunin1973/meshmuse) | ⭐1.5k — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (MIT) |
+||| [StashDock](https://github.com/StashDock/StashDock) | ⭐1.1k — A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension. (AGPL-3.0) |
 
 ## 📊 Token Usage & Cost Management
 
@@ -1118,6 +1120,7 @@
 | [seo-skills](https://github.com/everyinfra/seo-skills) | ⭐1.4k — Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, (Apache-2.0) |
 | [project-maya](https://github.com/mw00/project-maya) | ⭐4.0k — Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini ( (MIT) |
 | [🎥 Wan 2.2](https://github.com/Wan-Video/Wan2.2) | ⭐**19.9k** — **Alibaba's open-source video model that runs on your own GPU** — the reel's "China just wiped out Higgsfield" claim. **MoE architecture** (separate expert models per denoising timestep: more capacity, same compute cost), cinematic-grade aesthetic labels (lighting, composition, contrast, colour tone), **+65.6% images and +83.2% videos** over Wan 2.1 in training. The headline config is **TI2V-5B: 720p at 24 fps, text-to-video AND image-to-video, runs on a consumer GPU (README says a 4090)** — and it's 16×16×4 VAE-compressed. Sibling models: **Wan2.2-Animate-14B** (character animation/replacement), **Wan2.2-S2V-14B** (audio-driven speech-to-video, with CosyVoice TTS), T2V-A14B, I2V-A14B. Apache-2.0, Python. Integrated into **ComfyUI and Diffusers**; community accelerators include LightX2V, FastVideo, Cache-dit, Kijai's WanVideoWrapper and DiffSynth-Studio (FP8, layer-by-layer offload). ⚠️ **The reel's "free on your computer" needs a serious GPU** — the 5B/720p model is the one that fits consumer cards; the 14B models do not fit your Quadro T1000 4 GB. Also on Hugging Face as `Wan-AI/Wan2.2-TI2V-5B` (diffusers + safetensors). Predecessor **Wan2.1** (⭐17.6k, Apache-2.0) is still referenced by downstream work like Helios — last pushed 2026-03-05, effectively superseded. Last push of 2.2: 2026-09-21 — settled, not stale. (reelsuniai Dg4-kguSmi9) |
+||| [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⭐2.6k — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. (Apache-2.0) |
 
 
 <div align="center">
