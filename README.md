@@ -357,6 +357,7 @@
 | [iDroid](https://github.com/tiann/iDroid) | ⭐9.3k — Open an app. You're in iOS. (GPL-3.0) |
 | [mimvox](https://github.com/tarpetos/mimvox) | ⭐2.1k — Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version. |
 | [awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | ⭐4.5k — Curated list of awesome Claude trading resources. |
+||| [folio](https://github.com/Forward-Future/folio) | ⭐548 — Folio — a simple, clean, open-source PDF reader and editor (MIT) |
 
 
 ## 💻 Coding & AI Development
@@ -617,6 +618,8 @@
 | [zword](https://github.com/sai2fast/zword) | ⭐2.4k — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (Apache-2.0) |
 | [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | ⭐1.4k — Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on deskt |
 ||| [rscode](https://github.com/rokartur/rscode) | ⭐10.1k — Visual Studio Code, rebuilt in Rust (Apache-2.0) |
+||| [PastePlus](https://github.com/k7airos/PastePlus) | ⭐181 — Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT) (GPL-3.0) |
+||| [midulive](https://github.com/midudev/midulive) | ⭐883 — Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust. (GPL-3.0) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -941,6 +944,9 @@
 | [🎵 LastWave](https://github.com/Clash-Projects/LastWave-Native) | ⭐2.0k — Native Android YouTube Music client: ad-free streaming, algorithmic smart playlists, karaoke-synced lyrics, universal Last.fm scrobbler, offline downloads (GPL-3.0; from gittrend.io reel Des22JYgKf4) |
 | [💳 YouPI-PG](https://github.com/youpi-pg/YouPI-PG) | ⭐1.9k — Self-hosted UPI + COD payment gateway with zero per-transaction fees: drop-in script + pay button, bank SMS/email observers auto-verify payments (from reel Del85_MSK8M; formerly under zenux) |
 | [OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | ⭐862 — Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in. (AGPL-3.0) |
+||| [tailremote](https://github.com/LewisOrton/tailremote) | ⭐8.4k — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN. (AGPL-3.0) |
+||| [superbot](https://github.com/davidondrej/superbot) | ⭐588 — Open-source, self-hosted Grok Bot alternative (MIT) |
+||| [open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) | ⭐1.1k — Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades. (AGPL-3.0) |
 
 ## 🏡 Real Estate & Property Tech
 
