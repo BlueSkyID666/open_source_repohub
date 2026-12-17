@@ -358,6 +358,8 @@
 | [mimvox](https://github.com/tarpetos/mimvox) | ⭐2.1k — Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version. |
 | [awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | ⭐4.5k — Curated list of awesome Claude trading resources. |
 ||| [folio](https://github.com/Forward-Future/folio) | ⭐548 — Folio — a simple, clean, open-source PDF reader and editor (MIT) |
+||| [RecognizeMe](https://github.com/RyoShiori/RecognizeMe) | ⭐397 — Unlock your Mac with a glance👀 (GPL-3.0) |
+||| [Mochy-Music](https://github.com/realidkroo/Mochy-Music) | ⭐8.4k — A modern, cool, sleek music player. made with <3 (GPL-3.0) |
 
 
 ## 💻 Coding & AI Development
@@ -1029,6 +1031,7 @@
 | [🔄 Dagu](https://github.com/dagucloud/dagu) | ⭐4.3k — Self-hostable workflow orchestrator (DAG engine, web UI, no DB required) for teams whose main work isn't orchestration; GPL-3.0 (from reel/p Dd7ykrhDr9b) |
 | [🐸 Pullfrog](https://github.com/pullfrog/pullfrog) | ⭐1.3k — Model-agnostic BYOK GitHub bot that runs in GitHub Actions — PR review/fix automation, no vendor lock-in; MIT (from reel/p Dd7ykrhDr9b) |
 | [HolyArrs](https://github.com/HolyArrs/HolyArrs) | ⭐3.6k — One self-hosted app for your shows, movies and music. (AGPL-3.0) |
+||| [vertov-screen-recorder](https://github.com/ankurmans/vertov-screen-recorder) | ⭐587 — Open-source screen recorder and video messaging for Show-First Work. (AGPL-3.0) |
 
 ## 🛡️ Security & Pentesting
 
@@ -1127,6 +1130,7 @@
 | [project-maya](https://github.com/mw00/project-maya) | ⭐4.0k — Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini ( (MIT) |
 | [🎥 Wan 2.2](https://github.com/Wan-Video/Wan2.2) | ⭐**19.9k** — **Alibaba's open-source video model that runs on your own GPU** — the reel's "China just wiped out Higgsfield" claim. **MoE architecture** (separate expert models per denoising timestep: more capacity, same compute cost), cinematic-grade aesthetic labels (lighting, composition, contrast, colour tone), **+65.6% images and +83.2% videos** over Wan 2.1 in training. The headline config is **TI2V-5B: 720p at 24 fps, text-to-video AND image-to-video, runs on a consumer GPU (README says a 4090)** — and it's 16×16×4 VAE-compressed. Sibling models: **Wan2.2-Animate-14B** (character animation/replacement), **Wan2.2-S2V-14B** (audio-driven speech-to-video, with CosyVoice TTS), T2V-A14B, I2V-A14B. Apache-2.0, Python. Integrated into **ComfyUI and Diffusers**; community accelerators include LightX2V, FastVideo, Cache-dit, Kijai's WanVideoWrapper and DiffSynth-Studio (FP8, layer-by-layer offload). ⚠️ **The reel's "free on your computer" needs a serious GPU** — the 5B/720p model is the one that fits consumer cards; the 14B models do not fit your Quadro T1000 4 GB. Also on Hugging Face as `Wan-AI/Wan2.2-TI2V-5B` (diffusers + safetensors). Predecessor **Wan2.1** (⭐17.6k, Apache-2.0) is still referenced by downstream work like Helios — last pushed 2026-03-05, effectively superseded. Last push of 2.2: 2026-09-21 — settled, not stale. (reelsuniai Dg4-kguSmi9) |
 ||| [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⭐2.6k — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. (Apache-2.0) |
+||| [awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | ⭐3.1k — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. |
 
 
 <div align="center">
