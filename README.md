@@ -357,9 +357,10 @@
 | [iDroid](https://github.com/tiann/iDroid) | ⭐9.3k — Open an app. You're in iOS. (GPL-3.0) |
 | [mimvox](https://github.com/tarpetos/mimvox) | ⭐2.1k — Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version. |
 | [awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | ⭐4.5k — Curated list of awesome Claude trading resources. |
-||| [folio](https://github.com/Forward-Future/folio) | ⭐548 — Folio — a simple, clean, open-source PDF reader and editor (MIT) |
-||| [RecognizeMe](https://github.com/RyoShiori/RecognizeMe) | ⭐397 — Unlock your Mac with a glance👀 (GPL-3.0) |
-||| [Mochy-Music](https://github.com/realidkroo/Mochy-Music) | ⭐8.4k — A modern, cool, sleek music player. made with <3 (GPL-3.0) |
+|[folio](https://github.com/Forward-Future/folio) | ⭐548 — Folio — a simple, clean, open-source PDF reader and editor (MIT) |
+|[RecognizeMe](https://github.com/RyoShiori/RecognizeMe) | ⭐397 — Unlock your Mac with a glance👀 (GPL-3.0) |
+|[Mochy-Music](https://github.com/realidkroo/Mochy-Music) | ⭐8.4k — A modern, cool, sleek music player. made with <3 (GPL-3.0) |
+|[🪂 Freefall](https://github.com/walidboulanouar/freefall) | ⭐**25.0k** — **Open-source alternative to OpenAI's Skydive**: hold Ctrl+Space, say what you want, and it watches your screen live and starts clicking/typing while you're still talking. Works with **any** model — Claude, ChatGPT, Gemini, OpenRouter, or a local model via Ollama/LM Studio; can reuse an existing ChatGPT plan with no API key. Cheap commands ("scroll down", "open Safari") skip the model entirely via a fast decision model. **Safety gates**: asks before sending, deleting, paying or typing a password, and double-Esc hard-stops it. Ships an **MCP server** so Claude Code, Codex and Cursor can drive your screen too. MIT, Python. macOS 14+ (Apple silicon) is the supported build; Windows/Linux are preview. ⚠️ New (created 15 Dec 2026) and very busy — 1,600+ open issues. (from Nick Saraev reel 1164395243022192) |
 
 
 ## 💻 Coding & AI Development
